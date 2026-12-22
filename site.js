@@ -28,9 +28,9 @@ function show(d) {
   const render = () => {
     const id = location.hash.match(/^#\/nguoi\/(\d+)$/)?.[1];
     root.replaceChildren(h('main', {}, id ? personPage(d, id, photo, open, { find, details }) : [
-      h('div', {}, h('h1', {}, 'Nhà Mình'), h('p', { class: 'mute' }, `Cập nhật ngày ${new Date(d.updated_at).toLocaleDateString('vi-VN')}`)), overview(d, photo, open, find)]));
+      h('div', {}, h('h1', {}, 'Family'), h('p', { class: 'mute' }, `Cập nhật ngày ${new Date(d.updated_at).toLocaleDateString('vi-VN')}`)), overview(d, photo, open, find)]));
   };
-  document.title = 'Nhà Mình';
+  document.title = 'Family';
   render(); onNavigate(render); finderShortcut(find);
 }
 const form = document.querySelector('form'), err = form.querySelector('.err'), btn = form.querySelector('button');
